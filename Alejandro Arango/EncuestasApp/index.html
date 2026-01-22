@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>C-LAB SCAN - Diagnóstico Sistémico</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-white min-h-screen">
+
+    <div class="min-h-screen bg-fixed bg-cover bg-center bg-no-repeat 
+                bg-[linear-gradient(to_bottom,rgba(0,143,140,0.7),rgba(17,24,39,0.95)),url('fondo.png')] p-4 md:p-10">
+
+        <div class="bg-gray-700 p-8 rounded-t-xl border-x border-t border-gray-600 text-center">
+        <img src="logo.png" class="h-[180px] mx-auto mb-4">       
+        <h1 class="text-2xl font-bold mb-6" style="color: #008f8c;">C-LAB SCAN</h1>
+        <p> Alinear talento a la estrategia convierte cada acción del equipo en resultados sostenibles y ventaja competitiva.</p> <br>
+        <h2 class="text-2xl font-bold mb-6" style="color: #008f8c;">¿Qué es C-LAB SCAN ?</h2>
+        <p>C-Lab Scan es el diagnóstico sistémico gratuito de Crisal Mind Lab que evalúa qué tan alineado está el talento a la estrategia, identifica las causas que frenan la ejecución y define  prioridades de intervención que generan mayor impacto. Es tu punto de partida para enfocar personas y recursos.</p> <br>
+
+
+        <h1 class="text-2xl font-bold mb-6" style="color: #008f8c;">Alcance</h1>
+        <p>Destinado a gerentes generales, directivos y responsables de talento humano. No mide percepciones de colaboradores, solo visión directiva y sistémica que activa la toma de decisiones efectivas. </p> <br> 
+
+        <h1 class="text-2xl font-bold mb-6" style="color: #008f8c;">Beneficio clave  </h1>
+        <p>C-Lab Scan identifica brechas que frenan la estrategia, prioriza dónde invertir talento y recursos, y permite actuar antes que los desvíos afecten resultados. </p> <br> 
+
+        <h1 class="text-2xl font-bold mb-6" style="color: #008f8c;">INSTRUCCIONES:</h1>
+        <p>Lea cada una de las 18 preguntas y opciones de respuesta y seleccione el puntaje en la lista desplegable (▼) 
+            el número del 1 al 3 que mejor refleje la situación actual de la empresa. </p> <br> 
+
+
+        <div class="max-w-4xl mx-auto mt-8">
+            <div class="bg-[#008f8c]/10 border-l-4 border-[#008f8c] p-5 rounded-r-xl shadow-sm">
+                <div class="flex items-center mb-2">
+                    <svg class="w-6 h-6 text-[#008f8c] mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="id-13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                    </svg>
+                    <span class="font-bold text-[#008f8c] uppercase tracking-wider text-sm">Nota Importante: Políticas de confidencialidad</span>
+                </div>
+                <p class="text-gray-200 text-sm leading-relaxed">
+                    Al completar este diagnóstico, usted acepta que los datos serán utilizados exclusivamente para fines de análisis estratégico. 
+                    <span class="font-semibold text-white">La información compartida es estrictamente Confidencial.</span> ✓ Solo la usamos para su diagnóstico personalizado
+✓ NO compartimos con terceros
+✓ NO usamos para marketing sin su autorización
+✓ Puede solicitar eliminar sus datos en cualquier momento
+                </p>
+            </div> <br>
+        </div>
+
+<div class="bg-gray-700 p-8 rounded-b-xl border border-gray-600 shadow-2xl">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
+                <input type="text" id="nombre" placeholder="Nombre Completo" class="p-3 rounded bg-gray-800 border border-gray-600 outline-none focus:border-blue-500">
+                <input type="text" id="empresa" placeholder="Nombre empresa" class="p-3 rounded bg-gray-800 border border-gray-600 outline-none focus:border-blue-500">
+                <input type="text" id="sector" placeholder="Sector" class="p-3 rounded bg-gray-800 border border-gray-600 outline-none focus:border-blue-500">
+                <input type="text" id="pais" placeholder="Ciudad / País" class="p-3 rounded bg-gray-800 border border-gray-600 outline-none focus:border-blue-500">
+                <input type="text" id="empleados" placeholder="Número de empleados" class="p-3 rounded bg-gray-800 border border-gray-600 outline-none focus:border-blue-500">
+                <input type="text" id="antiguedad" placeholder="Antigüedad de la empresa" class="p-3 rounded bg-gray-800 border border-gray-600 outline-none focus:border-blue-500">
+            </div>
+
+<div id="contenedor-preguntas" class="space-y-10">
+                <h1 class="text-2xl font-bold mb-6" style="color: #008f8c;">Contexto</h1>
+                <h3 class="text-2xl font-bold mb-6" style="color: #43a3a8;">1. ¿Cuál es el reto estratégico y de talento?</h3>
+                <textarea id="reto1" placeholder="Tu respuesta" class="w-full p-4 rounded bg-gray-800 border border-gray-600 h-24 outline-none focus:border-blue-500"></textarea>
+
+                <h3 class="text-2xl font-bold mb-6" style="color: #43a3a8;">2. ¿Qué acciones se han tomado hoy?</h3>
+                <textarea id="reto2" placeholder="Tu respuesta" class="w-full p-4 rounded bg-gray-800 border border-gray-600 h-24 outline-none focus:border-blue-500"></textarea>
+
+                <h1 class="text-2xl font-bold mb-6" style="color: #008f8c;">Diagnóstico</h1>
+            </div>
+
+            <div class="mt-10 space-y-6">
+                <button onclick="enviarDiagnostico()" class="w-full bg-[#008f8c] hover:bg-[#007a78] py-5 rounded-xl font-bold text-2xl transition-all shadow-lg active:scale-95">
+                    ENVIAR DIAGNÓSTICO
+                </button>
+            </div>
+            <div id="msg" class="hidden mt-6 p-4 bg-[#008f8c] text-white text-center font-bold rounded-lg">
+                ✓ ¡Enviado con éxito!
+            </div>
+        </div>
+    </div>
+
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js";
+        import { getDatabase, ref, push } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-database.js";
+
+        const firebaseConfig = {
+            apiKey: "AIzaSyAXR9BZ6GejBrTWBWNdsOPKAICxzz7Kbj4",
+            authDomain: "encuestas-b3d90.firebaseapp.com",
+            databaseURL: "https://encuestas-b3d90-default-rtdb.firebaseio.com",
+            projectId: "encuestas-b3d90",
+            storageBucket: "encuestas-b3d90.firebasestorage.app",
+            messagingSenderId: "221089201103",
+            appId: "1:221089201103:web:f56663f72159828d0859a1"
+        };
+
+        const app = initializeApp(firebaseConfig);
+        const db = getDatabase(app);
+
+        const bancoPreguntas = [
+            {t: "1. ¿Existe un plan estratégico formal, actualizado y comunicado?", "o": ["No existe plan formal.", "Plan desactualizado o comunicación parcial.", "Plan formal, actualizado y comunicado a todos."]},
+            {t: "2. ¿Los líderes asignan recursos según prioridades estratégicas?", "o": ["No asignan recursos según prioridades.", "Asignación parcial según prioridades.", "Asignación total según prioridades."]},
+            {t: "3. ¿Los planes operativos están alineados e implementados?", "o": ["No hay planes operativos alineados.", "Alineados e implementados parcialmente.", "Todos los planes alineados e implementados."]},
+            {t: "4. ¿La estructura define interacción de cargos para la estrategia?", "o": ["No define interacciones.", "Define interacciones parcialmente.", "Define todas las interacciones de cargos y roles."]},
+            {t: "5. ¿Las responsabilidades de cargos son formales y comunicadas?", "o": ["No existen responsabilidades formales.", "Algunas responsabilidades son formales.", "Todas las responsabilidades son formales y comunicadas."]},
+            {t: "6. ¿Los procesos de talento son ágiles y alineados?", "o": ["No hay procesos formales o alineados.", "Algunos procesos son ágiles y alineados.", "Todos los procesos son ágiles y alineados."]},
+            {t: "7. ¿Líderes usan datos para tomar decisiones estratégicas?", "o": ["No existen datos ni reportes formales.", "Uso parcial de indicadores y reportes.", "Uso constante de indicadores para decisiones."]},
+            {t: "8. ¿Decisiones de talento se basan en indicadores?", "o": ["No se apoya en indicadores.", "Uso parcial o esporádico.", "Uso para todas las decisiones de talento."]},
+            {t: "9. ¿Los colaboradores usan la tecnología efectivamente?", "o": ["Existen brechas significativas de adopción.", "Uso en algunos equipos sin consistencia.", "Tecnología integrada y efectiva transversalmente."]},
+            {t: "10. ¿Se mide y gestiona la experiencia del colaborador?", "o": ["No existe modelo formal.", "Modelo formal gestionado parcialmente.", "Modelo completo para medir y gestionar."]},
+            {t: "11. ¿Hay propuesta de valor (EVP) como ventaja competitiva?", "o": ["No existe EVP formal.", "Definida pero no se usa como ventaja.", "Definida y se usa como ventaja competitiva."]},
+            {t: "12. ¿Se mide el impacto del liderazgo en la experiencia?", "o": ["No se mide impacto del liderazgo.", "Se mide parcialmente el impacto.", "Se mide totalmente el impacto y retención."]},
+            {t: "13. ¿Están identificados cargos críticos y talento clave?", "o": ["No están identificados.", "Identificados algunos cargos y talentos.", "Todos los cargos y talentos clave identificados."]},
+            {t: "14. ¿Se mide y gestiona el riesgo de perder talento?", "o": ["No se mide ni gestiona.", "Se gestiona para algunos talentos.", "Se gestiona para todo el talento clave."]},
+            {t: "15. ¿Se mide competencias y gestiona el desarrollo?", "o": ["No se miden competencias.", "Se mide pero no se gestiona el desarrollo.", "Se mide y todo talento tiene plan de desarrollo."]},
+            {t: "16. ¿Cultura definida y gestionada activamente?", "o": ["Sin definición clara.", "Definida sin gestión consistente.", "Definida y gestionada activamente."]},
+            {t: "17. ¿Cultura respalda adopción tecnológica y datos?", "o": ["No respalda tecnología ni datos.", "Respaldo parcial o inconsistente.", "Impulsa consistentemente tecnología y datos."]},
+            {t: "18. ¿Líderes son referentes de valores estratégicos?", "o": ["No guían ni refuerzan comportamientos.", "Guía parcial de comportamientos.", "Guía y refuerzo consistente de valores."]}
+        ]
+
+        const container = document.getElementById('contenedor-preguntas');
+        bancoPreguntas.forEach((p, i) => {
+            const index = i + 1;
+            let opcionesHtml = p.o.map((opt, v) => `
+                <label class="flex items-center p-3 rounded-lg border border-gray-600 hover:bg-gray-700 cursor-pointer">
+                    <input type="radio" name="p${index}" value="${v + 1}" class="w-4 h-4">
+                    <span class="ml-3 text-sm"><strong>${v + 1}.</strong> ${opt}</span>
+                </label>`).join('');
+            container.innerHTML += `
+                <div class="bg-gray-800 p-6 rounded-xl border-l-4 border-blue-500 shadow-md">
+                    <h3 class="text-2xl font-bold mb-6" style="color: #008f8c;">${p.t}</h3>
+                    <div class="grid grid-cols-1 gap-2">${opcionesHtml}</div>
+                </div>`;
+        });
+
+        window.enviarDiagnostico = function() {
+            try {
+                const nombre = document.getElementById('nombre').value;
+                const empresa = document.getElementById('empresa').value;
+                const respuestas = {};
+
+                for(let i=1; i<=18; i++) {
+                    const sel = document.querySelector(`input[name="p${i}"]:checked`);
+                    if(!sel) return alert("Falta responder la pregunta " + i);
+                    respuestas[`p${i}`] = parseInt(sel.value);
+                }
+
+                if(!nombre || !empresa) return alert("Nombre y Empresa son obligatorios.");
+
+                push(ref(db, 'calificaciones'), {
+                    nombre, empresa,
+                    sector: document.getElementById('sector').value,
+                    pais: document.getElementById('pais').value,
+                    empleados: document.getElementById('empleados').value,
+                    antiguedad: document.getElementById('antiguedad').value,
+                    reto1: document.getElementById('reto1').value,
+                    reto2: document.getElementById('reto2').value,
+                    respuestas,
+                    fecha: new Date().toISOString()
+                }).then(() => {
+                    document.getElementById('msg').classList.remove('hidden');
+                    alert("¡Enviado con éxito!");
+                    setTimeout(() => location.reload(), 2000);
+                });
+            } catch (e) {
+                alert("Error técnico: " + e.message);
+            }
+        };
+    </script>
+</body>
+</html>

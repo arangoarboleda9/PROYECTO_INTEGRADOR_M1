@@ -1,0 +1,105 @@
+<schemalist gettext-domain="grdesktop">
+  <schema id="org.nongnu.grdesktop" path="/org/nongnu/grdesktop/">
+    <key name="bitmapupd" type="b">
+      <default>false</default>
+      <summary>Force bitmap updates</summary>
+      <description>Force rdesktop to replaint bitmap updates.</description>
+    </key>
+    <key name="clientname" type="s">
+      <default>''</default>
+      <summary>Fake clientname</summary>
+      <description>Fake the local clientname. Used, if the terminal
+      server runs in user-mode.</description>
+    </key>
+    <key name="colorsize" type="i">
+      <default>0</default>
+      <summary>Colorsize for remote server.</summary>
+      <description>Define the available colors on the remote
+      server. This value is based on the selection box in
+      grdesktop.</description>
+    </key>
+    <key name="username" type="s">
+      <default>''</default>
+      <summary>Username to use.</summary>
+      <description>Windows user for login.</description>
+    </key>
+    <key name="password" type="s">
+      <default>''</default>
+      <summary>User password.</summary>
+    </key>
+    <key name="savepw" type="b">
+      <default>false</default>
+      <summary>Whether to save the password.</summary>
+    </key>
+    <key name="domain" type="s">
+      <default>''</default>
+      <summary>Domainname to use.</summary>
+      <description>Define the Windows-Domain on which rdesktop should
+      default login.</description>
+    </key>
+    <key name="geometry" type="s">
+      <default>'640x480'</default>
+      <summary>Windowssize of rdesktop</summary>
+      <description>Rdesktop use this windowsize for connection to the
+      remote host.</description>
+    </key>
+    <key name="hidewmdecoration" type="b">
+      <default>false</default>
+      <summary>Hide the window manager decoration</summary>
+      <description>Don't display the decoration (borders, icons, ...)
+      from the current window manager.</description>
+    </key>
+    <key name="hostnames" type="as">
+      <default>[]</default>
+      <summary>Last used hostnames</summary>
+      <description>Store the last ten hostnames for hostnames
+      combobox.</description>
+    </key>
+    <key name="showopts" type="b">
+      <default>false</default>
+      <summary>Show options in the connect window</summary>
+      <description>If set to "false", grdesktop's window will be
+      compact.</description>
+    </key>
+    <key name="rdp-protocol" type="i">
+      <default>0</default>
+      <summary>RDP protocol</summary>
+    </key>
+    <key name="keymap" type="s">
+      <default>'en-us'</default>
+    </key>
+    <key name="sound" type="i">
+      <default>0</default>
+    </key>
+    <key name="program" type="s">
+      <default>''</default>
+    </key>
+    <key name="ppath" type="s">
+      <default>''</default>
+    </key>
+    <key name="runprog" type="b">
+      <default>false</default>
+    </key>
+    <key name="motionevt" type="b">
+      <default>false</default>
+    </key>
+    <key name="noencryption" type="b">
+      <default>false</default>
+    </key>
+    <key name="wmkeybindings" type="b">
+      <default>false</default>
+    </key>
+    <key name="attconsole" type="b">
+      <default>false</default>
+    </key>
+    <key name="usessh" type="b">
+      <default>false</default>
+    </key>
+    <key name="sshuser" type="s">
+      <default>''</default>
+    </key>
+    <key name="sshhost" type="s">
+      <default>''</default>
+    </key>
+  </schema>
+</schemalist>

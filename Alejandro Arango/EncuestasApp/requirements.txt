@@ -1,0 +1,5 @@
+customtkinter
+pyrebase4
+matplotlib
+numpy
+pyperclip
